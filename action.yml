@@ -47,4 +47,4 @@ runs:
       github-token: ${{ inputs.github-token }}
       number: ${{ steps.pr.outputs.id }}
       key: component-tests-report
-      message: "🎭 [Playwright report](https://storage.yandexcloud.net/playwright-reports/${{ inputs.project }}/pulls/${{ steps.pr.outputs.id }}/index.html)${{ github.event.workflow_run.conclusion != 'success' && ' ❌' || '' }}"
+      message: "🎭 [Playwright report](https://storage.yandexcloud.net/playwright-reports/${{ inputs.project }}/pulls/${{ steps.pr.outputs.id }}/index.html) ${{ github.event.workflow_run.conclusion == 'success' && '✅' || '❌' }}"
