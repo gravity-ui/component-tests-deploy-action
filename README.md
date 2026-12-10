@@ -3,7 +3,7 @@
 A GitHub action that deploys Playwright component test reports to S3.
 It's the second action of sequence "Test -> Deploy Report".
 The report link is added to the PR description footer with [pr-footer-action](https://github.com/gravity-ui/pr-footer-action),
-marked ✅ or ❌ depending on the result of the test workflow.
+marked ❌ when the test workflow did not succeed.
 
 ## Inputs
 
